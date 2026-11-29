@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hodnota vlastního kapitálu ZP</title>
+  <script type="module"
+    src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.4.0/model-viewer.min.js"></script>
+  <style>
+    body { margin: 0; font-family: system-ui, sans-serif; color: #17222f; background: #f5f7fa; }
+    main { max-width: 72rem; margin: auto; padding: 1rem; }
+    model-viewer { display: block; width: 100%; height: 74vh; min-height: 320px; background: #fff; }
+    nav { display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 1rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Hodnota vlastního kapitálu ZP</h1>
+    <p>Tažením graf otáčejte. Přibližujte kolečkem nebo gestem dvěma prsty.</p>
+    <model-viewer src="../equity.glb" alt="Hodnota vlastního kapitálu ZP"
+      loading="eager" camera-controls touch-action="pan-y">
+    </model-viewer>
+    <nav aria-label="Grafy ocenění">
+      <a href="../ev/">Hodnota provozu</a>
+      <a href="../equity/">Hodnota vlastního kapitálu</a>
+    </nav>
+  </main>
+</body>
+</html>
